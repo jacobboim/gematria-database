@@ -2,50 +2,180 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gematria Database — Otzar HaSefarim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: -apple-system, 'Segoe UI', Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 24px; background: #faf8f4; color: #2a2420; }
-  h1 { font-size: 1.4rem; margin-bottom: 4px; text-align: center; }
-  .sub { color: #786f63; font-size: 0.9rem; margin-bottom: 20px; text-align: left; }
-  .controls { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; text-align: left; }
-  .controls select, .controls input { text-align: left; }
-  input, select { padding: 8px 10px; border-radius: 8px; border: 1px solid #d8d0c4; font-size: 0.95rem; }
-  input[type="text"] { flex: 1; min-width: 160px; }
-  .stats { font-size: 0.85rem; color: #908675; margin-bottom: 16px; text-align: left; }
-  .entry { background: #fff; border: 1px solid #e7e0d4; border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
-  .entry .word { font-size: 1.3rem; font-weight: 600; }
-  .entry .value { float: left; font-size: 1.1rem; font-weight: 700; color: #8a5a2b; direction: ltr; }
-  .entry .meta { font-size: 0.8rem; color: #8a8072; margin-top: 4px; direction: ltr; text-align: left; }
-  .entry .explanation { margin-top: 8px; font-size: 0.95rem; direction: ltr; text-align: left; }
-  .entry .source { margin-top: 6px; font-size: 0.8rem; color: #a08f6e; direction: ltr; text-align: left; }
-  .badge { display: inline-block; font-size: 0.7rem; padding: 2px 8px; border-radius: 999px; background: #efe7d8; color: #786038; margin-inline-start: 6px; }
+  :root {
+    --bg: #eef4f7;
+    --ink: #0f2230;
+    --muted: #4d6675;
+    --teal: #0e7490;
+    --teal-dark: #0a5a71;
+    --border: #c3dae6;
+    --card-bg: #ffffff;
+    --shadow: 0 2px 8px 0 rgba(0,0,0,0.07);
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 24px 48px;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  header {
+    text-align: center;
+    padding: 56px 0 36px;
+    margin: 0 0 32px;
+  }
+  header h1 {
+    font-family: 'Frank Ruhl Libre', serif;
+    font-weight: 900;
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    color: var(--teal);
+    margin: 0 0 10px;
+  }
+  header .sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--muted);
+    margin: 0;
+  }
+  .controls { display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
+  #search {
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    padding: 13px 18px;
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    direction: rtl;
+    text-align: right;
+  }
+  #search:focus, #sortBy:focus { outline: none; border-color: var(--teal); }
+  .controls-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between; direction: ltr; }
+  .pill-group { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pill {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .pill:hover { border-color: var(--teal); color: var(--teal-dark); }
+  .pill.active {
+    background: var(--teal);
+    color: #fff;
+    border-color: var(--teal);
+  }
+  #sortBy {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+  }
+  .stats { font-size: 13px; color: var(--muted); margin: 18px 0 16px; }
+  .entry {
+    background: var(--card-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    padding: 20px 22px 18px;
+    margin-bottom: 14px;
+  }
+  .entry-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .entry .word {
+    font-family: 'Frank Ruhl Libre', serif;
+    font-weight: 700;
+    font-size: 1.35rem;
+    color: var(--ink);
+  }
+  .entry .value {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--teal);
+    direction: ltr;
+    white-space: nowrap;
+  }
+  .badge {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-inline-start: 8px;
+  }
+  .badge.gematria { background: #d6eef3; color: var(--teal-dark); }
+  .badge.roshei_teivos { background: #e4d8f5; color: #5b2d8e; }
+  .badge.sofei_teivos { background: #fde4c8; color: #92450e; }
   .badge.warn { background: #fbe3e0; color: #a13a2d; }
-  #empty { text-align: center; color: #a89d8c; padding: 40px 0; }
+  .entry .explanation {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    direction: ltr;
+    text-align: left;
+    color: var(--ink);
+  }
+  .entry .source {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: var(--muted);
+    direction: ltr;
+    text-align: left;
+  }
+  #empty { text-align: center; color: var(--muted); padding: 60px 0; font-size: 0.95rem; }
 </style>
 </head>
 <body>
-<h1>Gematria / Roshei Teivos / Sofei Teivos Database</h1>
-<div class="sub">Sourced from the Otzar HaSefarim archive (Rav Itchie Meir Morgenstern, Rav Kluger, Rav Mottel, and more), built incrementally.</div>
+<header>
+  <h1>Gematria / Roshei Teivos / Sofei Teivos Database</h1>
+  <p class="sub">Sourced from the Otzar HaSefarim archive (Rav Itchie Meir Morgenstern, Rav Kluger, Rav Mottel, and more), built incrementally.</p>
+</header>
+
 <div class="controls">
   <input type="text" id="search" placeholder="Search a word or number…">
-  <select id="sortBy">
-    <option value="number">Sort: by number</option>
-    <option value="alpha">Sort: alphabetical (א-ת)</option>
-  </select>
-  <select id="filterType">
-    <option value="all">All types</option>
-    <option value="gematria">Gematria only</option>
-    <option value="roshei_teivos">Roshei Teivos only</option>
-    <option value="sofei_teivos">Sofei Teivos only</option>
-  </select>
+  <div class="controls-row">
+    <div class="pill-group" id="filterGroup">
+      <button class="pill active" data-filter="all">All</button>
+      <button class="pill" data-filter="gematria">Gematria</button>
+      <button class="pill" data-filter="roshei_teivos">Roshei Teivos</button>
+      <button class="pill" data-filter="sofei_teivos">Sofei Teivos</button>
+    </div>
+    <select id="sortBy">
+      <option value="number">Sort: by number</option>
+      <option value="alpha">Sort: alphabetical (א-ת)</option>
+    </select>
+  </div>
 </div>
+
 <div class="stats" id="stats">Loading…</div>
 <div id="list"></div>
 <div id="empty" style="display:none;">No entries yet — the collection task is still running.</div>
 
 <script>
 let DATA = { entries: [], meta: {} };
+let currentFilter = 'all';
 
 async function load() {
   try {
@@ -55,11 +185,6 @@ async function load() {
     DATA = { entries: [], meta: {} };
   }
   render();
-}
-
-function heb(n) {
-  // rough Hebrew numeral for display next to the number, not used for computation
-  return n;
 }
 
 // Some entries store `value` as a decorated string (e.g. 'שס"ד (364)') rather than
@@ -77,13 +202,18 @@ function numVal(e) {
   return 0;
 }
 
+const badgeLabel = {
+  gematria: 'גימטריא',
+  roshei_teivos: 'ר"ת',
+  sofei_teivos: 'ס"ת'
+};
+
 function render() {
   const q = document.getElementById('search').value.trim();
   const sortBy = document.getElementById('sortBy').value;
-  const filterType = document.getElementById('filterType').value;
   let entries = DATA.entries || [];
 
-  if (filterType !== 'all') entries = entries.filter(e => e.category === filterType);
+  if (currentFilter !== 'all') entries = entries.filter(e => e.category === currentFilter);
 
   if (q) {
     const qNum = parseInt(q, 10);
@@ -111,13 +241,14 @@ function render() {
   for (const e of entries) {
     const div = document.createElement('div');
     div.className = 'entry';
+    const cat = e.category || '';
     div.innerHTML = `
-      <div class="value">${numVal(e) || (e.value ?? e.computed_value ?? '')}</div>
-      <div class="word">${e.word || ''}
-        <span class="badge">${e.category === 'gematria' ? 'גימטריא' : e.category === 'roshei_teivos' ? 'ר"ת' : e.category === 'sofei_teivos' ? 'ס"ת' : e.category || ''}</span>
+      <div class="entry-top">
+        <div class="word">${e.word || ''}<span class="badge ${cat}">${badgeLabel[cat] || cat}</span></div>
+        <div class="value">${numVal(e) || (e.value ?? e.computed_value ?? '')}</div>
       </div>
-      <div class="explanation" dir="ltr">${e.explanation || ''}</div>
-      <div class="source" dir="ltr">${e.source_author || ''} — ${e.source_book || ''}${e.page ? ', p. ' + e.page : ''}</div>
+      <div class="explanation">${e.explanation || ''}</div>
+      <div class="source">${e.source_author || ''} — ${e.source_book || ''}${e.page ? ', p. ' + e.page : ''}</div>
     `;
     list.appendChild(div);
   }
@@ -125,7 +256,14 @@ function render() {
 
 document.getElementById('search').addEventListener('input', render);
 document.getElementById('sortBy').addEventListener('change', render);
-document.getElementById('filterType').addEventListener('change', render);
+document.querySelectorAll('#filterGroup .pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#filterGroup .pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    render();
+  });
+});
 
 load();
 </script>
