@@ -3,7 +3,7 @@
   "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
   "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
   "last_updated": "2026-12-28",
-  "entry_count": 982
+  "entry_count": 985
  },
  "entries": [
   {
@@ -8492,7 +8492,7 @@
    "computed_value": 515,
    "math_matches": true,
    "kolel_note": null,
-   "explanation": "Va'eschanan (515) equals tefillah (515), opening the parsha that teaches of Moshiach's still-greater power of prayer (tefillah l'ani) to come. Also taught, restated near-verbatim, in Rav Mottel's Stitchin Gilyon 91 (tshp-b/5782, p.488, Va'eschanan).",
+   "explanation": "Va'eschanan (515) equals tefillah (515), opening the parsha that teaches of Moshiach's still-greater power of prayer (tefillah l'ani) to come. Also taught, restated near-verbatim, in Rav Mottel's Stitchin Gilyon 91 (tshp-b/5782, p.488, Va'eschanan). Also restated again at Rav Mottel's Stitchin Gilyon 138 (tshp-g/5783, p.324, Va'eschanan).",
    "source_author": "Rav Mottel",
    "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
    "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -15748,6 +15748,54 @@
    "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-g",
    "page": 316,
    "link": "https://drive.google.com/file/d/1VyT-Ldl6X2s2gxGAmuJ2Nmf_jyM1Y58G/view#page=4",
+   "added_run": "2026-12-28"
+  },
+  {
+   "category": "gematria",
+   "word": "ואתחנן אל ה'",
+   "transliteration": "Va'eschanan el Hashem",
+   "value": "כ\"ב פעמים הוי\"ה (572)",
+   "computed_value": 572,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "\"Va'eschanan el Hashem\" (515+31+26=572) equals 22 times Havaya (26), paralleling the 22 days of Bein HaMetzarim prior to this parsha -- just as Hashem drew down 22 Havayos of mercy to sweeten the 22 days of judgment, so Moshe's own prayer here draws on that same count, teaching that the bond to the light of the future Redemption comes specifically through the power of prayer.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5783",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-g",
+   "page": 324,
+   "link": "https://drive.google.com/file/d/1kFbKBci5zUwxS02o0PEVx1ivjXVVzgkR/view#page=4",
+   "added_run": "2026-12-28"
+  },
+  {
+   "category": "gematria",
+   "word": "נחמו נחמו (במילואם, כפולים)",
+   "transliteration": "Nachamu Nachamu, spelled out in full, doubled",
+   "value": "כ\"ב פעמים יום (1232)",
+   "computed_value": 1232,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "Spelling out 'Nachamu' letter-by-letter (נו\"ן חי\"ת מ\"ם ו\"ו = 616 = תרי\"ו) and doubling it for the Haftarah's repeated 'Nachamu Nachamu' (1232) equals exactly 22 times 'yom' (day, 56) -- read as teaching that the Haftarah's double comfort answers, day for day, the same 22 days of Bein HaMetzarim that the earlier remez on 'Va'eschanan el Hashem' (also =22xHavaya) addresses.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5783",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-g",
+   "page": 324,
+   "link": "https://drive.google.com/file/d/1kFbKBci5zUwxS02o0PEVx1ivjXVVzgkR/view#page=4",
+   "added_run": "2026-12-28"
+  },
+  {
+   "category": "gematria",
+   "word": "כל ימי עולם",
+   "transliteration": "kol yemei olam (all the days of the world)",
+   "value": "ב' פעמים קכ\"ח (256)",
+   "computed_value": 256,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "\"Kol yemei olam\" (Haftaras Nitzavim) equals 256, which is twice 128 -- the value left when the four plain spellings of Havaya (4x26=104) are subtracted from the combined value of the Name's four classic fillings, Ayin-Beis/Samech-Gimmel/Mem-Hei/Beis-Nun (232) -- itself equal to four times 'lev' (heart, 32). The teaching reads the Seven Haftaros of Consolation as needing to draw their comfort from an eighth, higher source (the four fillings doubled), hinted in the eight-fold repetition of the spelled-out Name across the consolations.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5783",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-g",
+   "page": 324,
+   "link": "https://drive.google.com/file/d/1kFbKBci5zUwxS02o0PEVx1ivjXVVzgkR/view#page=4",
    "added_run": "2026-12-28"
   }
  ]
