@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1121
+    "entry_count": 1124
   },
   "entries": [
     {
@@ -13091,7 +13091,7 @@
       "computed_value": 379,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "The six month-cipher values the sefer gives for the summer months Nissan through Elul (72+67+63+62+58+57) sum to 379 (שע\"ט), which the sefer notes equals both סנהדרין (Sanhedrin) and כסא רחמים (the Throne of Mercy) -- tied to the theme of the 70-branched holy tree and the right-side (chesed) months. Restated again (same 379/291 ciphers) in this book_slug's Gilyon 124 (Tazria, 5783) p.208.",
+      "explanation": "The six month-cipher values the sefer gives for the summer months Nissan through Elul (72+67+63+62+58+57) sum to 379 (שע\"ט), which the sefer notes equals both סנהדרין (Sanhedrin) and כסא רחמים (the Throne of Mercy) -- tied to the theme of the 70-branched holy tree and the right-side (chesed) months. Restated again (same 379/291 ciphers) in this book_slug's Gilyon 124 (Tazria, 5783) p.208. [Also restated in Otzar Gilyonei Divrei Torah Stitchin 5784, Gilyon 174 (Tazria), p.256.]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gliyonei Divrei Torah Stitchin - 5782",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-b",
@@ -13107,7 +13107,7 @@
       "computed_value": 291,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "The six month-cipher values for the winter months Cheshvan through Adar (including the added leap-month, 53+52+49+48+45+44) sum to 291 (רצ\"א), which the sefer notes equals ארץ (Eretz) -- these are the left-side (din) months, as opposed to the right-side summer cipher.",
+      "explanation": "The six month-cipher values for the winter months Cheshvan through Adar (including the added leap-month, 53+52+49+48+45+44) sum to 291 (רצ\"א), which the sefer notes equals ארץ (Eretz) -- these are the left-side (din) months, as opposed to the right-side summer cipher. [Also restated in Otzar Gilyonei Divrei Torah Stitchin 5784, Gilyon 174 (Tazria), p.256.]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gliyonei Divrei Torah Stitchin - 5782",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-b",
@@ -16502,7 +16502,7 @@
       "computed_value": 210,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "'עמק' (210), as in the verse calling Chevron 'עמק חברון' (Bereishis 37:14), equals ten times 'אהי\"ה' (21) -- the companion half of the 'בני חת' breakdown (see that entry and the parallel 'חברן'=10xהוי\"ה), tied by the sefer to the start of Mitzrayim's exile via Yosef being sent from 'עמק חברון'.",
+      "explanation": "'עמק' (210), as in the verse calling Chevron 'עמק חברון' (Bereishis 37:14), equals ten times 'אהי\"ה' (21) -- the companion half of the 'בני חת' breakdown (see that entry and the parallel 'חברן'=10xהוי\"ה), tied by the sefer to the start of Mitzrayim's exile via Yosef being sent from 'עמק חברון'. [Also restated in this same book_slug's Gilyon 174 (Tazria), p.256.]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
@@ -17964,6 +17964,54 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 240,
       "link": "https://drive.google.com/file/d/1D6-Mk7quBK1-OKPQlAYgV_JgnTF5w3dw/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "לשון הרע / אסתר",
+      "transliteration": "lashon hara / Esther",
+      "value": null,
+      "computed_value": 661,
+      "math_matches": true,
+      "kolel_note": "reached by taking the full milui of אדנ\"י (אל\"ף דל\"ת נו\"ן יו\"ד = 671) minus 10",
+      "explanation": "לשון הרע and אסתר both equal 661, and that same value is reached by the full spelled-out milui of the Name אדנ\"י (671) minus the letter yud's own value (10) -- read as the 'removal of the ten of chochmah' from the attribute of Malchus. The sefer ties this to lashon hara's root being a splitting off of Malchus from its Master, paralleled by Esther's own concealment (hester) within the courts of the nations while remaining inwardly faithful.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 256,
+      "link": "https://drive.google.com/file/d/1C-UL3ig65scJZV3EQB9d6Lkg_bXkxI6v/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "ב' פעמים עין",
+      "transliteration": "twice ayin (eye)",
+      "value": null,
+      "computed_value": 260,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Twice עין (130 each, referring to the kohen's two examining eyes in the tzaraas laws) equals ten times הוי\"ה (26x10=260) -- read as the kohen's gaze drawing down da'as/chochmah (associated with the Name Havaya) to heal the nega, tying the mitzvah of the kohen's inspection to the mochin needed to reverse the tzaraas.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 256,
+      "link": "https://drive.google.com/file/d/1C-UL3ig65scJZV3EQB9d6Lkg_bXkxI6v/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "וטמאה שבעת ימים / עץ הדעת טוב ורע",
+      "transliteration": "vetam'ah shivat yamim / eitz hada'at tov vara",
+      "value": null,
+      "computed_value": 933,
+      "math_matches": true,
+      "kolel_note": "with the kolel (+1): עץ הדעת טוב ורע(932)+1=933",
+      "explanation": "The phrase 'וטמאה שבעת ימים' (Vayikra 12:2, on the new mother's days of tum'ah) equals, with the kolel, עץ הדעת טוב ורע -- read as: the opposite of the Eitz HaChaim is the Eitz HaDaas Tov V'Ra, and tzaraas itself is nicknamed 'a deep matter' because it stems from that same tree's duality, which the parsha's remedy (through the kohen's gaze and the turn from nega to oneg) comes to rectify.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 256,
+      "link": "https://drive.google.com/file/d/1C-UL3ig65scJZV3EQB9d6Lkg_bXkxI6v/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
