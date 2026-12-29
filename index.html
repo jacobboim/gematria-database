@@ -145,15 +145,15 @@
     text-align: left;
   }
   #empty { text-align: center; color: var(--muted); padding: 60px 0; font-size: 0.95rem; }
-  #pagination {
+  .pagination {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 14px;
-    margin: 28px 0 12px;
+    margin: 16px 0;
     direction: ltr;
   }
-  #pagination button {
+  .pagination button {
     font-family: 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 600;
@@ -164,13 +164,13 @@
     color: var(--teal-dark);
     cursor: pointer;
   }
-  #pagination button:disabled {
+  .pagination button:disabled {
     color: var(--muted);
     cursor: default;
     opacity: 0.5;
   }
-  #pagination button:not(:disabled):hover { border-color: var(--teal); }
-  #pagination .page-info { font-size: 13px; color: var(--muted); }
+  .pagination button:not(:disabled):hover { border-color: var(--teal); }
+  .pagination .page-info { font-size: 13px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -196,12 +196,17 @@
 </div>
 
 <div class="stats" id="stats">Loading…</div>
+<div class="pagination" id="paginationTop" style="display:none;">
+  <button class="prevPage">← Prev</button>
+  <span class="page-info"></span>
+  <button class="nextPage">Next →</button>
+</div>
 <div id="list"></div>
 <div id="empty" style="display:none;">No entries yet — the collection task is still running.</div>
-<div id="pagination" style="display:none;">
-  <button id="prevPage">← Prev</button>
-  <span class="page-info" id="pageInfo"></span>
-  <button id="nextPage">Next →</button>
+<div class="pagination" id="paginationBottom" style="display:none;">
+  <button class="prevPage">← Prev</button>
+  <span class="page-info"></span>
+  <button class="nextPage">Next →</button>
 </div>
 
 <script>
@@ -283,11 +288,12 @@ function render() {
 
   document.getElementById('empty').style.display = totalMatches ? 'none' : 'block';
 
-  const pagination = document.getElementById('pagination');
-  pagination.style.display = totalMatches ? 'flex' : 'none';
-  document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${totalPages}`;
-  document.getElementById('prevPage').disabled = currentPage <= 1;
-  document.getElementById('nextPage').disabled = currentPage >= totalPages;
+  for (const el of document.querySelectorAll('.pagination')) {
+    el.style.display = totalMatches ? 'flex' : 'none';
+    el.querySelector('.page-info').textContent = `Page ${currentPage} of ${totalPages}`;
+    el.querySelector('.prevPage').disabled = currentPage <= 1;
+    el.querySelector('.nextPage').disabled = currentPage >= totalPages;
+  }
 
   for (const e of pageEntries) {
     const div = document.createElement('div');
@@ -316,8 +322,16 @@ document.querySelectorAll('#filterGroup .pill').forEach(btn => {
     render();
   });
 });
-document.getElementById('prevPage').addEventListener('click', () => { currentPage--; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-document.getElementById('nextPage').addEventListener('click', () => { currentPage++; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+document.querySelectorAll('.prevPage').forEach(btn => btn.addEventListener('click', () => {
+  currentPage--;
+  render();
+  document.getElementById('paginationTop').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}));
+document.querySelectorAll('.nextPage').forEach(btn => btn.addEventListener('click', () => {
+  currentPage++;
+  render();
+  document.getElementById('paginationTop').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}));
 
 load();
 </script>
