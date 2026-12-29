@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1089
+    "entry_count": 1093
   },
   "entries": [
     {
@@ -62,7 +62,7 @@
       "computed_value": 151,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "מקוה equals the Name אהיה spelled out with the letter ה filled in as ה\"ה (מילוי ההין), rooting the mikvah's purifying power in that Name. Also found in Bat Ayin (Avraham Dov of Avritch), Vayakhel-Pekudei 51 (p.1294), as the combined gematria of all six ר\"ת+ס\"ת letters of אלה פקודי המשכן together.",
+      "explanation": "מקוה equals the Name אהיה spelled out with the letter ה filled in as ה\"ה (מילוי ההין), rooting the mikvah's purifying power in that Name. Also found in Bat Ayin (Avraham Dov of Avritch), Vayakhel-Pekudei 51 (p.1294), as the combined gematria of all six ר\"ת+ס\"ת letters of אלה פקודי המשכן together. [Also found in Otzar Gilyonei Divrei Torah Stitchin - 5784 (Rav Mottel, Gilyon 165, Mishpatim, p.180): מקוה (151) = אלקי\"ם (86) + אדנ\"י (65), tied there to the Arizal's teaching that immersion in a mikveh sweetens the judgment of שם אלקים.]",
       "source_author": "Unknown (commentary on Baal Shem Tov)",
       "source_book": "Mekor Mayim Chayim on Baal Shem Tov",
       "book_slug": "mekor-mayim-chayim-on-baal-shem-tov",
@@ -10386,7 +10386,7 @@
       "computed_value": 190,
       "math_matches": true,
       "kolel_note": "with the kolel (+1)",
-      "explanation": "קץ equals 191 with the kolel, matching the combined pesukim of Parshas Vayigash (106) and Parshas Vayechi (85) -- the two closed/joined parshiyos whose very joining conceals the 'Keitz' Yaakov wished to reveal. (Restated verbatim in Otzar Gilyonei Divrei Torah Stitchin - 5784, Gilyon 159/p.132 -- same Vayigash+Vayechi pesukim-count derivation.)",
+      "explanation": "קץ equals 191 with the kolel, matching the combined pesukim of Parshas Vayigash (106) and Parshas Vayechi (85) -- the two closed/joined parshiyos whose very joining conceals the 'Keitz' Yaakov wished to reveal. (Restated verbatim in Otzar Gilyonei Divrei Torah Stitchin - 5784, Gilyon 159/p.132 -- same Vayigash+Vayechi pesukim-count derivation.) [Also found in Otzar Gilyonei Divrei Torah Stitchin - 5784 (Rav Mottel, Gilyon 165, Mishpatim, p.180): קץ (190) = ב' פעמים יחוד 'יהי\"ה אדנ\"י' (2 x 95), paired there with יעקב (182) = ב' פעמים יחוד 'הוי\"ה אדנ\"י' (2 x 91).]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5782",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-b",
@@ -17452,6 +17452,70 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 172,
       "link": "https://drive.google.com/file/d/1uHXPZDMV8pw7SlkaXEbEfKylJ9JXqmuv/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "לחם",
+      "transliteration": "lechem (bread)",
+      "value": 78,
+      "computed_value": 78,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "לחם (78) equals ג' פעמים הוי\"ה -- three times the Name הוי\"ה (26), corresponding to the Name's three tenses (היה הוה ויהיה / 'מלך מלך ימלוך'), read into the verse 'וברך את לחמך ואת מימיך' (bless your bread and your water) as the reward for keeping the parsha's judgments.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 180,
+      "link": "https://drive.google.com/file/d/1b1_5IHyED2frFetFLFBA_LMHGL560srz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "מים",
+      "transliteration": "mayim (water)",
+      "value": 90,
+      "computed_value": 90,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "ג' פעמים יהיה (three times the word יהיה, 30 each) equals 90, the gematria of מים -- a companion teaching to the לחם=3xהוי\"ה entry on this same page, reading the same verse's 'bread' as elevated into 'water' once the three tenses of the Name are fully revealed.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 180,
+      "link": "https://drive.google.com/file/d/1b1_5IHyED2frFetFLFBA_LMHGL560srz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "תסדר",
+      "transliteration": "tesader (Onkelos's rendering of 'tasim')",
+      "value": 664,
+      "computed_value": 664,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Onkelos renders 'אשר תשים לפניהם' as 'תסדר קדמיהון'. תסדר (664) equals ש\"ך (320) + פ\"ר (280) + דין (64), the two root judgments (of שם אדנ\"י and שם אלקים) together with their common word דין -- reading the Targum's choice of 'תסדר' as itself alluding to the sweetening of both judgments taught on this page.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 180,
+      "link": "https://drive.google.com/file/d/1b1_5IHyED2frFetFLFBA_LMHGL560srz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "קדמיהון",
+      "transliteration": "kadmeihon (Onkelos's rendering of 'lifneihem')",
+      "value": 215,
+      "computed_value": 215,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "קדמיהון and מקוה דין (mikveh of judgment) are built from the very same seven letters, so they share the same gematria (215) -- read as Onkelos's own 'קדמיהון' alluding to the mikveh-based sweetening of judgment taught on this page.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 180,
+      "link": "https://drive.google.com/file/d/1b1_5IHyED2frFetFLFBA_LMHGL560srz/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
