@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1117
+    "entry_count": 1121
   },
   "entries": [
     {
@@ -2142,7 +2142,7 @@
       "computed_value": 414,
       "math_matches": true,
       "kolel_note": "doubled value of אור (207), not kolel",
-      "explanation": "Sechok (laughter/joy) equals twice the value of אור (light), reflecting that the Keser-level light which is \"coming and not-coming\" (מטי ולא מטי) -- renewed every instant -- is what specifically produces sechok, as opposed to ordinary light/pleasure which does not; this is why the future joy is described as \"אז ימלא שחוק פינו.\" Also found restated in Rav Mottel, Otzar Gilyonei Divrei Torah Stitchin - 5781, Gilyon 45 (Ki Seitzei), p.380, via ב' פעמים אור = בשמחה ובטוב לבב; and again in Gilyon 122 (Otzar Gilyonei Divrei Torah Stitchin - 5783, p.184), derived there from חסרון כיס (414) as well, with a companion teaching that after the Churban, each אור lost its aleph (206 instead of 207), so the two together total בית (412) rather than שחוק (414) -- logged as a separate entry.",
+      "explanation": "Sechok (laughter/joy) equals twice the value of אור (light), reflecting that the Keser-level light which is \"coming and not-coming\" (מטי ולא מטי) -- renewed every instant -- is what specifically produces sechok, as opposed to ordinary light/pleasure which does not; this is why the future joy is described as \"אז ימלא שחוק פינו.\" Also found restated in Rav Mottel, Otzar Gilyonei Divrei Torah Stitchin - 5781, Gilyon 45 (Ki Seitzei), p.380, via ב' פעמים אור = בשמחה ובטוב לבב; and again in Gilyon 122 (Otzar Gilyonei Divrei Torah Stitchin - 5783, p.184), derived there from חסרון כיס (414) as well, with a companion teaching that after the Churban, each אור lost its aleph (206 instead of 207), so the two together total בית (412) rather than שחוק (414) -- logged as a separate entry. [This same שחוק=ב\"פ אור teaching-cluster (including בית=412 and the companion עולה/צו/דבר remazim) is restated at length in Otzar Gilyonei Divrei Torah Stitchin - 5784 (tshp-d), Gilyon 172/Tzav-Parah, p.240, which also adds a new route to the same 414: חסרון כיס.]",
       "source_author": "Rav Itchie Meir Morgenstern",
       "source_book": "דעה חכמה לנפשך - ויקרא, תשפ\"ה",
       "book_slug": "dchm-vykra-tshp-h",
@@ -11408,7 +11408,7 @@
       "computed_value": 446,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "'צוה' (101, see the companion entry on this page) plus the bare word 'משה' (345) together equal 'משה במילואו' (Moshe fully spelled out, 446) -- which is exactly the gematria of 'כן עשו' (Shemot 39:32, 'so they did'), teaching that Klal Yisrael's fulfillment of the command to build the Mishkan bound them to the complete/filled-out dimension of Moshe Rabbeinu himself.",
+      "explanation": "'צוה' (101, see the companion entry on this page) plus the bare word 'משה' (345) together equal 'משה במילואו' (Moshe fully spelled out, 446) -- which is exactly the gematria of 'כן עשו' (Shemot 39:32, 'so they did'), teaching that Klal Yisrael's fulfillment of the command to build the Mishkan bound them to the complete/filled-out dimension of Moshe Rabbeinu himself. [Also restated verbatim in Otzar Gilyonei Divrei Torah Stitchin - 5784 (tshp-d), Gilyon 170/Pekudei, p.220.]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5782",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-b",
@@ -16384,7 +16384,7 @@
     },
     {
       "category": "gematria",
-
+      "word": "עובד",
       "transliteration": "Oved (Ruth's son, Dovid HaMelech's grandfather)",
       "value": "חסיד (82)",
       "computed_value": 82,
@@ -17900,6 +17900,70 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 212,
       "link": "https://drive.google.com/file/d/1Wl5lV2aY872vra_ep5a-oleb3ZWsIeLz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "חור / רוח / אחור",
+      "transliteration": "Chur / Ruach / Achor",
+      "value": null,
+      "computed_value": 214,
+      "math_matches": true,
+      "kolel_note": "אחור needs +1 kolel (214+1=215) to reach חור/רוח's value of 214",
+      "explanation": "Chur's own name (חור, 214) is an exact anagram of רוח (ruach) from 'va'amaleh oto Ruach Elokim' said of Betzalel (Shemos 31:3) -- read as Chur's hidden merit (for giving his life trying to stop the Eigel) standing inside the very 'ruach' that filled Betzalel, Chur's own grandson. With the kolel, the same letters (חור/רוח, 214) also reach אחור (215), the 'other side'/avodah zarah that Chur's mesirus nefesh stood directly against.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 220,
+      "link": "https://drive.google.com/file/d/1k2vv8bCZWQ91twR604Tnbw7SHT97BASl/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "בראשית / אתר יבש",
+      "transliteration": "Bereishit / Eiter Yavesh",
+      "value": null,
+      "computed_value": 913,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The Torah's opening word בראשית is a letter-for-letter anagram of אתר יבש ('a dry place', one of the tzerufim of בראשית cited from Tikkunei Zohar 82) -- both equal 913. Read as: the world began as an 'אתר יבש' devoid of the moisture of kedusha, and Klal Yisrael's mitzvos -- beginning with Kiddush HaChodesh, the very first mitzvah -- were given to turn that 'יבש' into 'חדש' (same gematria as יבש, 312), bringing chiyus into a dry world.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 248,
+      "link": "https://drive.google.com/file/d/1AiXq3BRhaJLQOrZhEh9LREBRPseis1WL/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "ראשית/אחרית gap / בעבור זה",
+      "transliteration": "reishit minus acharit / ba'avur zeh",
+      "value": null,
+      "computed_value": 292,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The gematria gap between ראשית (911) and אחרית (619) is exactly 292 -- the value of בעבור זה (as in the Haggadah's 'ba'avur zeh asah Hashem li'). Read as: 'reishis' only outranks 'acharis' when the hidden potential of being first is joined to actual, visible deed in this world ('בעבור זה'), tying the theme of Pesach's own hiddush/reishis to revealed action, not potential alone.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 248,
+      "link": "https://drive.google.com/file/d/1AiXq3BRhaJLQOrZhEh9LREBRPseis1WL/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "גוף / כיס",
+      "transliteration": "guf / kis",
+      "value": null,
+      "computed_value": 89,
+      "math_matches": true,
+      "kolel_note": "with the kolel (+1): גוף(89)+1=90=כיס",
+      "explanation": "The body (גוף) is cast as the soul's 'pouch' (כיס), the two words matching with the kolel (89/90) -- tying the Gemara's teaching that zerizus intensifies specifically when there is a 'chisaron kis' (lit. a pocket-loss, i.e. a monetary stake) to the body's own role as the soul's literal 'kis' that can be gained or lost through the mitzvah.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 240,
+      "link": "https://drive.google.com/file/d/1D6-Mk7quBK1-OKPQlAYgV_JgnTF5w3dw/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
