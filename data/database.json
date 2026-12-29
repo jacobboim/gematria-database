@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1177
+    "entry_count": 1181
   },
   "entries": [
     {
@@ -18860,6 +18860,70 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 420,
       "link": "https://drive.google.com/file/d/11Mk-wS-Xe4WE1T4PM6hlrpl_LHpjB4pn/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "תבא",
+      "transliteration": "tavo",
+      "value": "י\"ג פעמים א\"ל (403)",
+      "computed_value": 403,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "'תבא' (from 'והיה כי תבא אל הארץ', Devarim 26:1) equals 403, i.e. 13 (the Thirteen Attributes of Mercy) times א\"ל (31) -- the thirteen midos being rooted in the first and most basic Name א\"ל, per the Arizal.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 428,
+      "link": "https://drive.google.com/file/d/1ZGRF_C7bcYiajr864CzF5hrQcFddwy9G/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "בכורים",
+      "transliteration": "bikurim (as spelled by the sefer, without the first yud)",
+      "value": "ט' פעמים א\"ל (279)",
+      "computed_value": 278,
+      "math_matches": true,
+      "kolel_note": "+1 (kolel) to reach the sefer's stated 279",
+      "explanation": "The word 'בכורים' (tied to the Bikkurim parsha, Devarim 26:1-11) equals, with the kolel, 279 -- 9 times א\"ל (31) -- paired with the preceding entry's תבא=13x א\"ל, read together as the 22 days from Rosh Hashanah through Shemini Atzeres, each day corresponding to one occurrence of א\"ל.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 428,
+      "link": "https://drive.google.com/file/d/1ZGRF_C7bcYiajr864CzF5hrQcFddwy9G/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "מכה",
+      "transliteration": "makah (plague/blow)",
+      "value": 65,
+      "computed_value": 65,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "'מכה' (as in 'והפלא ה' את מכותך', Devarim 28:59) equals 65, the same value as אדנ\"י -- tied to the sefer's extended discussion of galus being experienced through Shem Adonay (din tempered through malchus) rather than the fully revealed Shem Havayah.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 428,
+      "link": "https://drive.google.com/file/d/1ZGRF_C7bcYiajr864CzF5hrQcFddwy9G/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "פלא",
+      "transliteration": "pele (wonder)",
+      "value": "אל\"ף (111)",
+      "computed_value": 111,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "'פלא' equals 111, the same value as the spelled-out (milui) form of the letter Aleph (אל\"ף) -- read as the hint that Shem Adonay (which begins with aleph) is itself an illumination of the 'elyon pele', the hidden Name 'higher' than all revealed gilui, which only shines through in full at the time of geulah.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 428,
+      "link": "https://drive.google.com/file/d/1ZGRF_C7bcYiajr864CzF5hrQcFddwy9G/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
