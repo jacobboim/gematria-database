@@ -154,7 +154,7 @@
 </header>
 
 <div class="controls">
-  <input type="text" id="search" placeholder="Search a word or number…">
+  <input type="text" id="search" placeholder="Search a word, number, or author (e.g. Mottel)…">
   <div class="controls-row">
     <div class="pill-group" id="filterGroup">
       <button class="pill active" data-filter="all">All</button>
@@ -217,10 +217,13 @@ function render() {
 
   if (q) {
     const qNum = parseInt(q, 10);
+    const qLower = q.toLowerCase();
     entries = entries.filter(e => {
       if (!isNaN(qNum) && numVal(e) === qNum) return true;
       if (e.word && e.word.includes(q)) return true;
-      if (e.transliteration && e.transliteration.toLowerCase().includes(q.toLowerCase())) return true;
+      if (e.transliteration && e.transliteration.toLowerCase().includes(qLower)) return true;
+      if (e.source_author && e.source_author.toLowerCase().includes(qLower)) return true;
+      if (e.source_book && e.source_book.toLowerCase().includes(qLower)) return true;
       return false;
     });
   }
