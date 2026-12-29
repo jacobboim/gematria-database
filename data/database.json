@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1112
+    "entry_count": 1117
   },
   "entries": [
     {
@@ -16384,7 +16384,7 @@
     },
     {
       "category": "gematria",
-      "word": "עובד",
+
       "transliteration": "Oved (Ruth's son, Dovid HaMelech's grandfather)",
       "value": "חסיד (82)",
       "computed_value": 82,
@@ -17821,6 +17821,86 @@
       "explanation": "Eigel (103, the golden calf) combined with Yaakov (182) equals 285 = parah (the red heifer), hinting that the tikkun for the sin of the Eigel -- brought through the Parah Adumah -- comes specifically through the aspect of Yaakov Avinu, 'the mother that must come and wipe up after her calf' (Bamidbar Rabbah 19:8).",
       "page": 204,
       "link": "https://drive.google.com/file/d/1Thb6pS-Dx_9GZm6QjPH5tCS1ruGE9dAP/view#page=4"
+    },
+    {
+      "category": "gematria",
+      "word": "מאת הככר",
+      "transliteration": "me'at hakikar",
+      "value": 686,
+      "computed_value": 686,
+      "math_matches": true,
+      "kolel_note": "with the kolel (+1)",
+      "explanation": "The verse's own phrase 'me'at hakikar' (686) equals shamayim va'aretz (687, heaven and earth) with the kolel, teaching that the hundred adanim (sockets) made from the half-shekel silver unify heaven and earth.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 212,
+      "link": "https://drive.google.com/file/d/1Wl5lV2aY872vra_ep5a-oleb3ZWsIeLz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "חשבון",
+      "transliteration": "cheshbon",
+      "value": 366,
+      "computed_value": 366,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Cheshbon ('reckoning/accounting', 366) equals Shem Havayah spelled as the word 'Shem' plus the Name itself (340+26=366), hinting that the exact science of counting (as in counting Klal Yisrael via the half-shekel) is itself an illumination of Hashem's certainty, free of the doubt (safek) of Amalek.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 212,
+      "link": "https://drive.google.com/file/d/1Wl5lV2aY872vra_ep5a-oleb3ZWsIeLz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "עון ועמלק",
+      "transliteration": "avon ve'Amalek",
+      "value": 366,
+      "computed_value": 366,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Avon (126) plus Amalek (240) together equal 366 = cheshbon, teaching that through the clear 'reckoning' of Shem Havayah one subdues both sin (avon) and the doubt of Amalek at once -- the counting-mitzvah of Adar (shekalim) is specifically what breaks Amalek.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 212,
+      "link": "https://drive.google.com/file/d/1Wl5lV2aY872vra_ep5a-oleb3ZWsIeLz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "קכ\"ז מדינות",
+      "transliteration": "kaf-chaf-zayin medinot",
+      "value": 127,
+      "computed_value": 127,
+      "math_matches": true,
+      "kolel_note": "the raw gap cheshbon(366) minus Amalek(240) is 126; with the kolel it is 127",
+      "explanation": "The 127 provinces of Achashveirosh correspond to the gap between cheshbon (366, Shem Havayah) and Amalek (240) -- Queen Esther's reign over precisely this many provinces is what overpowered Amalek's tumah, revealing Hashem's Name through the miracle of Purim.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 212,
+      "link": "https://drive.google.com/file/d/1Wl5lV2aY872vra_ep5a-oleb3ZWsIeLz/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "עשרים גרה",
+      "transliteration": "esrim gerah",
+      "value": 828,
+      "computed_value": 828,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The twenty gerah that make up a whole shekel (828) equal twice sechok (414x2, 'laughter'/'joy'), tied to the teaching that full joy will only return when the Beis HaMikdash's missing light is restored; one therefore prays 'veshekel esa beveis nachon venisa' for that tikkun.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 212,
+      "link": "https://drive.google.com/file/d/1Wl5lV2aY872vra_ep5a-oleb3ZWsIeLz/view#page=4",
+      "added_run": "2026-12-29"
     }
   ]
 }
