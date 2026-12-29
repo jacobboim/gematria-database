@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1124
+    "entry_count": 1126
   },
   "entries": [
     {
@@ -4766,7 +4766,7 @@
       "computed_value": 151,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "From \"בספר מלחמות ה': את והב בסופה\" — סופה (151) equals the combined Names אלקים (86, strict judgment) and אדני (65, mastery): the battle against the yetzer hara is to affirm there is a Judge and Master over it.",
+      "explanation": "From \"בספר מלחמות ה': את והב בסופה\" — סופה (151) equals the combined Names אלקים (86, strict judgment) and אדני (65, mastery): the battle against the yetzer hara is to affirm there is a Judge and Master over it. Also reached via a new route in Rav Mottel's Emor gilyon (5784, p.288): ב' פעמים 'כהן' (150, with the kolel =151) = אלקים+אדני (151).",
       "source_author": "Naftali Tzvi Horowitz of Ropshitz",
       "source_book": "Zera Kodesh",
       "book_slug": "zera-kodesh",
@@ -11280,7 +11280,7 @@
       "computed_value": 624,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "The word 'תדרך' (Devarim 33:29, 've'atah al bamoseimo tidroch') and the word 'חירות' (freedom) are both, independently, the same gematria as the combined total of all four backward (achorayim) fillings of the Names of Havaya (624, see the מחני entry on this page) -- teaching that the 'freedom' from the Angel of Death attained at Har Sinai is of a piece with that fourfold completeness. Also reached independently in Gilyon 152 (Chayei Sara, 5784/tshp-d, p.76) via a different route: the gap between עבד(76) and בן(52) is כ\"ד(24), and 24xהוי\"ה(26)=624=חירות.",
+      "explanation": "The word 'תדרך' (Devarim 33:29, 've'atah al bamoseimo tidroch') and the word 'חירות' (freedom) are both, independently, the same gematria as the combined total of all four backward (achorayim) fillings of the Names of Havaya (624, see the מחני entry on this page) -- teaching that the 'freedom' from the Angel of Death attained at Har Sinai is of a piece with that fourfold completeness. Also reached independently in Gilyon 152 (Chayei Sara, 5784/tshp-d, p.76) via a different route: the gap between עבד(76) and בן(52) is כ\"ד(24), and 24xהוי\"ה(26)=624=חירות. Also reached via a new route in this same sefer's Pesach gilyon (5784, p.264): ג' פעמים 'לחם עני' (3x208=624) = חירות (624).",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5782",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-b",
@@ -17462,7 +17462,7 @@
       "computed_value": 78,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "לחם (78) equals ג' פעמים הוי\"ה -- three times the Name הוי\"ה (26), corresponding to the Name's three tenses (היה הוה ויהיה / 'מלך מלך ימלוך'), read into the verse 'וברך את לחמך ואת מימיך' (bless your bread and your water) as the reward for keeping the parsha's judgments.",
+      "explanation": "לחם (78) equals ג' פעמים הוי\"ה -- three times the Name הוי\"ה (26), corresponding to the Name's three tenses (היה הוה ויהיה / 'מלך מלך ימלוך'), read into the verse 'וברך את לחמך ואת מימיך' (bless your bread and your water) as the reward for keeping the parsha's judgments. Also found restated verbatim in this same sefer's Pesach gilyon (5784, p.264): לחם = ג' פעמים הוי\"ה.",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
@@ -18012,6 +18012,38 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 256,
       "link": "https://drive.google.com/file/d/1C-UL3ig65scJZV3EQB9d6Lkg_bXkxI6v/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "גרון",
+      "transliteration": "garon",
+      "value": "258 (ג' פעמים אלקים)",
+      "computed_value": 259,
+      "math_matches": true,
+      "kolel_note": "with the kolel (+1)",
+      "explanation": "The word 'garon' (throat) numerically equals, with the kolel, 3x Elokim (258) -- the throat is read as the narrow passage between the neshamah (head) and the guf (body), where the three Elokim-level worlds of Beriah-Yetzirah-Asiyah (each a tzimtzum/boundary) hold sway, and the kelipah of Mitzrayim grips exactly at that chokepoint to keep guf and neshamah from uniting; the geulah comes through the mouth (speech and eating) re-joining them, as on Leil HaSeder.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 264,
+      "link": "https://drive.google.com/file/d/1wg_WvPhA42RTfzdlkrPVDoxrOPAAdZy8/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "והכהן",
+      "transliteration": "vehakohen",
+      "value": "אלקים (86)",
+      "computed_value": 86,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "'Vehakohen' (referring to the Kohen Gadol) equals Elokim (86) exactly -- read as: the Kohen Gadol sweetens the strict judgments of the Name Elokim, while the ordinary Kohen Hedyot (whose own name 'mei'achiv', his brother, equals Adonay, 65) sweetens the gentler judgments of the Name Adonay; together the two Kohanim's names equal (with the kolel) Elokim+Adonay combined.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 288,
+      "link": "https://drive.google.com/file/d/1LXuec2qzT-a17x3vjpzAAaYRRVwZ3BOz/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
