@@ -145,6 +145,32 @@
     text-align: left;
   }
   #empty { text-align: center; color: var(--muted); padding: 60px 0; font-size: 0.95rem; }
+  #pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 28px 0 12px;
+    direction: ltr;
+  }
+  #pagination button {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    color: var(--teal-dark);
+    cursor: pointer;
+  }
+  #pagination button:disabled {
+    color: var(--muted);
+    cursor: default;
+    opacity: 0.5;
+  }
+  #pagination button:not(:disabled):hover { border-color: var(--teal); }
+  #pagination .page-info { font-size: 13px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -172,10 +198,17 @@
 <div class="stats" id="stats">Loading…</div>
 <div id="list"></div>
 <div id="empty" style="display:none;">No entries yet — the collection task is still running.</div>
+<div id="pagination" style="display:none;">
+  <button id="prevPage">← Prev</button>
+  <span class="page-info" id="pageInfo"></span>
+  <button id="nextPage">Next →</button>
+</div>
 
 <script>
 let DATA = { entries: [], meta: {} };
 let currentFilter = 'all';
+let currentPage = 1;
+const PAGE_SIZE = 25;
 
 async function load() {
   try {
@@ -233,15 +266,30 @@ function render() {
     return (a.word || '').localeCompare(b.word || '', 'he');
   });
 
+  const totalMatches = entries.length;
+  const totalPages = Math.max(1, Math.ceil(totalMatches / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  if (currentPage < 1) currentPage = 1;
+  const pageStart = (currentPage - 1) * PAGE_SIZE;
+  const pageEntries = entries.slice(pageStart, pageStart + PAGE_SIZE);
+
   const list = document.getElementById('list');
   list.innerHTML = '';
   document.getElementById('stats').textContent =
-    `${entries.length} of ${(DATA.entries || []).length} entries` +
+    (totalMatches
+      ? `Showing ${pageStart + 1}–${Math.min(pageStart + PAGE_SIZE, totalMatches)} of ${totalMatches} entries`
+      : `0 of ${(DATA.entries || []).length} entries`) +
     (DATA.meta && DATA.meta.last_updated ? ` · last updated ${DATA.meta.last_updated}` : '');
 
-  document.getElementById('empty').style.display = entries.length ? 'none' : 'block';
+  document.getElementById('empty').style.display = totalMatches ? 'none' : 'block';
 
-  for (const e of entries) {
+  const pagination = document.getElementById('pagination');
+  pagination.style.display = totalMatches ? 'flex' : 'none';
+  document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${totalPages}`;
+  document.getElementById('prevPage').disabled = currentPage <= 1;
+  document.getElementById('nextPage').disabled = currentPage >= totalPages;
+
+  for (const e of pageEntries) {
     const div = document.createElement('div');
     div.className = 'entry';
     const cat = e.category || '';
@@ -257,16 +305,19 @@ function render() {
   }
 }
 
-document.getElementById('search').addEventListener('input', render);
-document.getElementById('sortBy').addEventListener('change', render);
+document.getElementById('search').addEventListener('input', () => { currentPage = 1; render(); });
+document.getElementById('sortBy').addEventListener('change', () => { currentPage = 1; render(); });
 document.querySelectorAll('#filterGroup .pill').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('#filterGroup .pill').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     currentFilter = btn.dataset.filter;
+    currentPage = 1;
     render();
   });
 });
+document.getElementById('prevPage').addEventListener('click', () => { currentPage--; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+document.getElementById('nextPage').addEventListener('click', () => { currentPage++; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
 load();
 </script>
