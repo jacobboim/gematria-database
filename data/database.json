@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1141
+    "entry_count": 1144
   },
   "entries": [
     {
@@ -18284,6 +18284,54 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 304,
       "link": "https://drive.google.com/file/d/1hZXlU5KEpO6WdvN-LZLR5Q--i8PRj-tO/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "יקר",
+      "transliteration": "yakar (precious, within the phrase 'אבן יקר')",
+      "value": "עולה כמנין עמר",
+      "computed_value": 310,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The sefer phrases this as 'אבן יקר בגימ' עמר' (a precious stone = the Omer), but the exact numeric match is the word 'יקר' itself equaling 'עמר' (310) -- tying the Omer offering's barley to the process of refining the body's 'dust' element into something as precious as the sapphire of the Luchot.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 312,
+      "link": "https://drive.google.com/file/d/12_87p4a_nbhRDeQxtI7i1-HbJg4mszgf/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "ספיר",
+      "transliteration": "sapir (sapphire)",
+      "value": "עולה כמנין עפר",
+      "computed_value": 350,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "'Sapir' (sapphire, evoking the Luchot's sapphire stone) equals 'afar' (dust, 350) exactly -- the dust-element of the body is meant to be refined until it is as precious as the sapphire of the Tablets, via the Omer and Shtei HaLechem's process completed by Shavuos. A different word, 'עפר' alone, already has a separate derivation in the database (50x7, Shemittah x Yovel, tshp-g/232); this is the new word 'ספיר' reaching the same value, kept distinct per the dedup rule.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 312,
+      "link": "https://drive.google.com/file/d/12_87p4a_nbhRDeQxtI7i1-HbJg4mszgf/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "וספרתם לכם",
+      "transliteration": "usefartem lachem (and you shall count for yourselves)",
+      "value": "בגימ' שני פעמים לחת",
+      "computed_value": 876,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The Sefirah verse's own opening words 'וספרתם לכם' (Vayikra 23:15) equal exactly twice 'לחת' (tablet, 438x2=876) -- hinting at the two Luchot given at Har Sinai, which the counting of the Omer prepares for. The value 438 ('לחת') itself is already logged via the four-wives/ברזל cluster from Gilyon 139/143 (tshp-g/332); this is a distinct verse-based derivation reaching the doubled value directly, kept as its own entry.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 312,
+      "link": "https://drive.google.com/file/d/12_87p4a_nbhRDeQxtI7i1-HbJg4mszgf/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
