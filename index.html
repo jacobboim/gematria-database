@@ -99,12 +99,15 @@
     padding: 20px 22px 18px;
     margin-bottom: 14px;
   }
-  .entry-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .entry-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
   .entry .word {
     font-family: 'Frank Ruhl Libre', serif;
     font-weight: 700;
     font-size: 1.35rem;
     color: var(--ink);
+    min-width: 0;
+    overflow-wrap: break-word;
+    flex: 1 1 auto;
   }
   .entry .value {
     font-family: 'Inter', sans-serif;
@@ -113,6 +116,10 @@
     color: var(--teal);
     direction: ltr;
     white-space: nowrap;
+  }
+  @media (max-width: 560px) {
+    .entry-top { flex-direction: column; align-items: flex-start; gap: 6px; }
+    .entry .value { white-space: normal; }
   }
   .badge {
     display: inline-block;
