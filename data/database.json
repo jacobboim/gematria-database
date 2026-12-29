@@ -2,8 +2,8 @@
   "meta": {
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
-    "last_updated": "2026-12-28",
-    "entry_count": 1055
+    "last_updated": "2026-12-29",
+    "entry_count": 1059
   },
   "entries": [
     {
@@ -6366,7 +6366,7 @@
       "computed_value": 196,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "ים סוף equals 196 = 14x14 (י\"ד פעמים י\"ד), tied to the letter נ being the 14th letter of the alphabet -- the Nun (50th gate of understanding/kedushah) that was revealed when the sea split, since 'ים' itself equals 50 (נ). [Also found in Gilyon 18, p.144 (Mishpatim-Shekalim): the same value 196 is reached via the milui (full spelling) of the letters קו\"ף and ה\"ה (186+10=196), hinting that at Kri'as Yam Suf the letter ק of 'קוף' (end of ים סוף) was transformed into ה, paralleling how the mitzvah of machatzis hashekel/tzedakah transforms ק into ה (צדקה = צ ד ק ה).",
+      "explanation": "ים סוף equals 196 = 14x14 (י\"ד פעמים י\"ד), tied to the letter נ being the 14th letter of the alphabet -- the Nun (50th gate of understanding/kedushah) that was revealed when the sea split, since 'ים' itself equals 50 (נ). [Also found in Gilyon 18, p.144 (Mishpatim-Shekalim): the same value 196 is reached via the milui (full spelling) of the letters קו\"ף and ה\"ה (186+10=196), hinting that at Kri'as Yam Suf the letter ק of 'קוף' (end of ים סוף) was transformed into ה, paralleling how the mitzvah of machatzis hashekel/tzedakah transforms ק into ה (צדקה = צ ד ק ה). [Also reached a third way in Otzar Gilyonei Divrei Torah Stitchin 5784 (tshp-d), Gilyon 158/p.124: the gap between 'עבר' (272) and 'עבד' (76) is likewise 196, read there as the transformation from being Pharaoh's 'eved' (slave) to Hashem's 'oveir' (one who crossed/passed through the sea).]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -13686,7 +13686,7 @@
       "computed_value": 600,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "'שש' (the fine linen Yosef was dressed in, Bereishis 41:42, and a hint to the sixth of the Sefiros, Yesod) equals exactly 'פסים' (190, from his original coat) plus 'קדוש' (410, the sanctified hairs of the companion entry) -- 190+410=600 -- read as showing that Yosef's new garment of royal linen completed both the earlier rectification of the Kesones Pasim and the rectification of Esav's 'aderes se'ar' through the holy hairs.",
+      "explanation": "'שש' (the fine linen Yosef was dressed in, Bereishis 41:42, and a hint to the sixth of the Sefiros, Yesod) equals exactly 'פסים' (190, from his original coat) plus 'קדוש' (410, the sanctified hairs of the companion entry) -- 190+410=600 -- read as showing that Yosef's new garment of royal linen completed both the earlier rectification of the Kesones Pasim and the rectification of Esav's 'aderes se'ar' through the holy hairs. [Also restated verbatim in Otzar Gilyonei Divrei Torah Stitchin 5784 (tshp-d), Gilyon 158/p.124, Parshas Vayigash.]",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5783",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-g",
@@ -16911,6 +16911,70 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 116,
       "link": "https://drive.google.com/file/d/1hG3c0vVXyW1pATgS080kbIXpoeWGOH0X/view#page=4",
+      "added_run": "2026-12-28"
+    },
+    {
+      "category": "gematria",
+      "word": "יהודה + יוסף",
+      "transliteration": "Yehudah + Yosef",
+      "value": "מקום (186)",
+      "computed_value": 186,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "When Yehuda approached Yosef (ויגש אליו), the Sefer HaLikutim teaches this itself fixed the idea of 'makom' (place) for tefillah (cf. 'kove'a makom li'tfilaso') -- fittingly, 'יהודה' plus 'יוסף' together equal 'מקום' (186), and doubled (2x186=372) they equal 'שבע' (seven), alluding to how the five years of famine were annulled and turned to plenty once Yehuda and Yosef were united.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 124,
+      "link": "https://otzar-hasefarim.vercel.app/v/rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d/124",
+      "added_run": "2026-12-28"
+    },
+    {
+      "category": "gematria",
+      "word": "אליו",
+      "transliteration": "eilav (from 'vayigash eilav Yehudah')",
+      "value": "הוי\"ה + אהי\"ה פשוטים (47)",
+      "computed_value": 47,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The word 'אליו' in 'ויגש אליו יהודה' equals the plain (pashut) spellings of the two Names הוי\"ה (26) and אהי\"ה (21) combined -- the Arizal's own source for why 'ברוך אתה' at the start of Shemoneh Esrei fixes one's place in prayer by the yud-spelling milui of these Names, which Yehuda's approach to Yosef likewise embodies.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 124,
+      "link": "https://otzar-hasefarim.vercel.app/v/rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d/124",
+      "added_run": "2026-12-28"
+    },
+    {
+      "category": "gematria",
+      "word": "ת\"י",
+      "transliteration": "tav-yud (410, the 410 hairs of Ze'ir Anpin)",
+      "value": "קדוש (410)",
+      "computed_value": 410,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The Arizal's 'ת\"י nimin' (410 holy hairs of Ze'ir Anpin) equals 'קדוש' (410) -- the same word used of the Nazir ('kadosh yihyeh'), teaching that Yosef's completed overcoming of Esav's 'adderes se'ar' (hairy mantle) in Egypt brought him to the full completion of these holy hairs.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 124,
+      "link": "https://otzar-hasefarim.vercel.app/v/rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d/124",
+      "added_run": "2026-12-28"
+    },
+    {
+      "category": "gematria",
+      "word": "רוגז",
+      "transliteration": "rogez (agitation/anger, from 'al tirgezu baderech')",
+      "value": "גבורה (216)",
+      "computed_value": 216,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Yosef's warning to his brothers 'אל תרגזו בדרך' is read as a warning not to arouse 'רוגז', which equals 'גבורה' (216, severity/harsh judgment) -- Yosef wanted their journey down to Mitzrayim, the start of the exile, to proceed instead in the merit of Avraham's middah of chesed.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 124,
+      "link": "https://otzar-hasefarim.vercel.app/v/rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d/124",
       "added_run": "2026-12-28"
     }
   ]
