@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2026-12-29",
-    "entry_count": 1174
+    "entry_count": 1177
   },
   "entries": [
     {
@@ -5998,7 +5998,6 @@
       "computed_value": 396,
       "math_matches": true,
       "kolel_note": "with the kolel (+1): computed 396 vs. stated 395 (5x79)",
-
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -8911,7 +8910,7 @@
       "computed_value": 52,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "\"בכל שעריך\" -- בכל (52) equals twice the Name Havaya (26), the attribute of chessed and mercy through which the judgments of שעריך are sweetened.",
+      "explanation": "\"בכל שעריך\" -- בכל (52) equals twice the Name Havaya (26), the attribute of chessed and mercy through which the judgments of שעריך are sweetened. Also reached via a new route in this same sefer's Ki Seitzei gilyon (5784, p.420): בכל(52, plain-mem reading)=בים(52), from the phrase 'לשמרך בכל דרכיך', read as 'בים דרך' tying to chodesh Elul's own 'hanosein bayam derech' (Yeshayah 43:16).",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -8927,7 +8926,7 @@
       "computed_value": 341,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "\"כי יקרא קן צפור לפניך\" (Devarim 22:6) -- כי יקרא (341) equals the name of Moshiach ben David, מנחם בן עמיאל, per the Zohar's identification of shiluach hakein with arousing mercy for Moshiach's coming.",
+      "explanation": "\"כי יקרא קן צפור לפניך\" (Devarim 22:6) -- כי יקרא (341) equals the name of Moshiach ben David, מנחם בן עמיאל, per the Zohar's identification of shiluach hakein with arousing mercy for Moshiach's coming. Also restated verbatim in this same sefer's Ki Seitzei gilyon (5784, p.420).",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -8943,7 +8942,7 @@
       "computed_value": 520,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "קן צפר (520) equals the name of Moshiach ben Yosef, נחמיה בן חושיאל (Pirkei Heichalos 39:1), paired with the previous entry's מנחם בן עמיאל for Moshiach ben David.",
+      "explanation": "קן צפר (520) equals the name of Moshiach ben Yosef, נחמיה בן חושיאל (Pirkei Heichalos 39:1), paired with the previous entry's מנחם בן עמיאל for Moshiach ben David. Also restated verbatim in this same sefer's Ki Seitzei gilyon (5784, p.420).",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -8959,7 +8958,7 @@
       "computed_value": 190,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "\"לפניך\" (from the same verse) equals קץ (190, the \"end of days\"), continuing the shiluach-hakein/Moshiach cluster -- the letter ק (=10x10, the tenth power of ten) alludes to malchus/Moshiach ben David, and צ (=10x9) to yesod/Moshiach ben Yosef.",
+      "explanation": "\"לפניך\" (from the same verse) equals קץ (190, the \"end of days\"), continuing the shiluach-hakein/Moshiach cluster -- the letter ק (=10x10, the tenth power of ten) alludes to malchus/Moshiach ben David, and צ (=10x9) to yesod/Moshiach ben Yosef. Also restated verbatim in this same sefer's Ki Seitzei gilyon (5784, p.420), there tied further to 2x 'א\"ל' spelled out in full (אלף+למד=185, x2=370=ש\"ע/י' פעמים הבל) yielding the word 'הפנים'.",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -11281,7 +11280,7 @@
       "computed_value": 624,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "The word 'תדרך' (Devarim 33:29, 've'atah al bamoseimo tidroch') and the word 'חירות' (freedom) are both, independently, the same gematria as the combined total of all four backward (achorayim) fillings of the Names of Havaya (624, see the מחני entry on this page) -- teaching that the 'freedom' from the Angel of Death attained at Har Sinai is of a piece with that fourfold completeness. Also reached independently in Gilyon 152 (Chayei Sara, 5784/tshp-d, p.76) via a different route: the gap between עבד(76) and בן(52) is כ\"ד(24), and 24xהוי\"ה(26)=624=חירות. Also reached via a new route in this same sefer's Pesach gilyon (5784, p.264): ג' פעמים 'לחם עני' (3x208=624) = חירות (624).",
+      "explanation": "The word 'תדרך' (Devarim 33:29, 've'atah al bamoseimo tidroch') and the word 'חירות' (freedom) are both, independently, the same gematria as the combined total of all four backward (achorayim) fillings of the Names of Havaya (624, see the מחני entry on this page) -- teaching that the 'freedom' from the Angel of Death attained at Har Sinai is of a piece with that fourfold completeness. Also reached independently in Gilyon 152 (Chayei Sara, 5784/tshp-d, p.76) via a different route: the gap between עבד(76) and בן(52) is כ\"ד(24), and 24xהוי\"ה(26)=624=חירות. Also reached via a new route in this same sefer's Pesach gilyon (5784, p.264): ג' פעמים 'לחם עני' (3x208=624) = חירות (624). Also reached via a new route in this same sefer's Ki Seitzei gilyon (5784, p.420): ב' פעמים 'חדש'(2x312=624)=י\"ב פעמים 'בן'(624), from the phrase 'תדרך' itself.",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5782",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-b",
@@ -11999,7 +11998,6 @@
       "transliteration": "kotz",
       "value": 196,
       "computed_value": 196,
-
       "explanation": "The numeric gap between the letters ד (4) and ר (200), whose confusion with one another (per the Arizal's ketubah/kutz-vedardar teaching on Bereishis 3:18) reflects the flaw bein Divine Providence (ד) and the externalized 'leg/regel' (ר), equals exactly קוץ ('thorn') -- the very word the posuk uses for the consequence of that original sin, and the root of the tikkun that transforms 'regel' into 'degel' (flag) at the degalim of Bamidbar.",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5782",
@@ -17928,7 +17926,7 @@
       "computed_value": 913,
       "math_matches": true,
       "kolel_note": null,
-      "explanation": "The Torah's opening word בראשית is a letter-for-letter anagram of אתר יבש ('a dry place', one of the tzerufim of בראשית cited from Tikkunei Zohar 82) -- both equal 913. Read as: the world began as an 'אתר יבש' devoid of the moisture of kedusha, and Klal Yisrael's mitzvos -- beginning with Kiddush HaChodesh, the very first mitzvah -- were given to turn that 'יבש' into 'חדש' (same gematria as יבש, 312), bringing chiyus into a dry world.",
+      "explanation": "The Torah's opening word בראשית is a letter-for-letter anagram of אתר יבש ('a dry place', one of the tzerufim of בראשית cited from Tikkunei Zohar 82) -- both equal 913. Read as: the world began as an 'אתר יבש' devoid of the moisture of kedusha, and Klal Yisrael's mitzvos -- beginning with Kiddush HaChodesh, the very first mitzvah -- were given to turn that 'יבש' into 'חדש' (same gematria as יבש, 312), bringing chiyus into a dry world. Also reached via a new route in this same sefer's Ki Seitzei gilyon (5784, p.420): בראשית(913, +1 kolel)=12x עבד(76).",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
@@ -18800,7 +18798,6 @@
       "link": "https://drive.google.com/file/d/1Hrk7o7k8QpfE8USnkksiq-Nnc7rs9vu-/view#page=4",
       "added_run": "2026-12-29"
     },
-
     {
       "category": "gematria",
       "word": "תבער",
@@ -18815,6 +18812,54 @@
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
       "page": 412,
       "link": "https://drive.google.com/file/d/1Hrk7o7k8QpfE8USnkksiq-Nnc7rs9vu-/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "ימ\"ל ל\"ת (מילוי 'גד' פחות אותיות עצמן)",
+      "transliteration": "yud-mem-lamed, lamed-tav (the extra milui letters of 'Gad', beyond its two own letters)",
+      "value": "עולה בגי' ימין פשוטה",
+      "computed_value": 510,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Moshe's blessing 'ברוך מרחיב גד' (Devarim 33:20) is tied to the month of Elul (corresponding to shevet Gad): spelling out 'Gad' in full (ג=גימ\"ל, ד=דל\"ת) and taking only the extra milui letters beyond the two letters themselves (ימ\"ל + ל\"ת = 80+430) totals 510, exactly 'ימין פשוטה' (Hashem's 'outstretched right hand' that accepts the penitent, Tanchuma Beshalach 15) -- tying Gad's own territorial expansion to the extended right hand of teshuvah associated with chodesh Elul.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 420,
+      "link": "https://drive.google.com/file/d/11Mk-wS-Xe4WE1T4PM6hlrpl_LHpjB4pn/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "ימין פשוטה + י'",
+      "transliteration": "yamin peshutah plus the letter yud",
+      "value": "עולה בגי' מזל בתולה",
+      "computed_value": 520,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Adding the letter yud (10, tied to Elul per Sefer Yetzirah 5:3) to the preceding entry's 'ימין פשוטה' (510) reaches 520, exactly 'מזל בתולה' (Virgo), the mazal of chodesh Elul -- the extended right hand of teshuvah is specifically drawn through Elul's own mazal.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 420,
+      "link": "https://drive.google.com/file/d/11Mk-wS-Xe4WE1T4PM6hlrpl_LHpjB4pn/view#page=4",
+      "added_run": "2026-12-29"
+    },
+    {
+      "category": "gematria",
+      "word": "י' פעמים הבל",
+      "transliteration": "10 x Hevel",
+      "value": "עולה בגי' ש\"ע (נהורין)",
+      "computed_value": 370,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "Ten times 'הבל' (Hevel, 37) equals 370, the numeric value of ש\"ע -- the 370 'nehorin' (lights) of the Igulim per the Arizal (Eitz Chaim, Sha'ar 8, Perek 5) -- tied on this page to 'קץ' and the aveirah of Kayin against Hevel, whose own lost 'light of the Panim' (Bereishis 4:4-5) is read as rooted in this same 370-light concept.",
+      "source_author": "Rav Mottel",
+      "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
+      "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
+      "page": 420,
+      "link": "https://drive.google.com/file/d/11Mk-wS-Xe4WE1T4PM6hlrpl_LHpjB4pn/view#page=4",
       "added_run": "2026-12-29"
     }
   ]
