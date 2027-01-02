@@ -3,7 +3,7 @@
     "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
     "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
     "last_updated": "2027-01-02",
-    "entry_count": 1498
+    "entry_count": 1502
   },
   "entries": [
     {
@@ -16767,7 +16767,7 @@
       "computed_value": 339,
       "math_matches": true,
       "kolel_note": "with the kolel (+1), matching שם = 340",
-      "explanation": "'נר חנוכה' (with the kolel) equals שם (340), continuing the פך שמן=יפת wordplay: the oil-jug (יפת, Yefes) becomes the Chanukah lamp which 'dwells in the tents of Shem' (ישכון באהלי שם), rectifying Yefes's good into Shem's kedusha.",
+      "explanation": "'נר חנוכה' (with the kolel) equals שם (340), continuing the פך שמן=יפת wordplay: the oil-jug (יפת, Yefes) becomes the Chanukah lamp which 'dwells in the tents of Shem' (ישכון באהלי שם), rectifying Yefes's good into Shem's kedusha. Also found in Bat Ayin (Avraham Dov of Avritch, p.401): י״ג פעמים הוי״ה עם המקור (13x26, plus 1 for 'with the source') = 339 = נר חנוכה, tying the 13 middos harachamim to the light of the Chanukah candle.",
       "source_author": "Rav Mottel",
       "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
       "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
@@ -24000,6 +24000,70 @@
       "book_slug": "bat-ayin",
       "page": 1217,
       "link": "https://www.sefaria.org/Bat_Ayin (§ Bat Ayin — Vayakhel 26)",
+      "added_run": "2027-01-02"
+    },
+    {
+      "category": "gematria",
+      "word": "אל אביהם",
+      "transliteration": "Keil Avihem",
+      "value": 89,
+      "computed_value": 89,
+      "math_matches": true,
+      "kolel_note": "plain (non-sofit) value for final mem, per this sefer's established convention",
+      "explanation": "Yosef's drive to always add good (מוסיף תמיד בבחינת טוב) comes from the quality of 'א\"ל אבי\"הם', which equals חנוכה -- the attribute of chochmah -- the very trait that lets one reject evil and choose good, thereby drawing down life and blessing for Klal Yisrael.",
+      "source_author": "Avraham Dov of Avritch",
+      "source_book": "Bat Ayin",
+      "book_slug": "bat-ayin",
+      "page": 450,
+      "link": "https://www.sefaria.org/Bat_Ayin",
+      "added_run": "2027-01-02"
+    },
+    {
+      "category": "gematria",
+      "word": "כ\"ה (בכסלו)",
+      "transliteration": "Kaf-Hei (25, Chanukah's date)",
+      "value": 25,
+      "computed_value": 25,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "The 25th of Kislev (כ\"ה בכסלו, the date Chanukah begins) equals דכא ('the lowly/crushed'), per the verse 'I dwell with the crushed and lowly of spirit' (Yeshayah 57:15) -- the more one sees himself as merely a beginning (חינוך), the more the Shechinah rests upon him.",
+      "source_author": "Avraham Dov of Avritch",
+      "source_book": "Bat Ayin",
+      "book_slug": "bat-ayin",
+      "page": 445,
+      "link": "https://www.sefaria.org/Bat_Ayin",
+      "added_run": "2027-01-02"
+    },
+    {
+      "category": "gematria",
+      "word": "כסלו",
+      "transliteration": "Kislev",
+      "value": 116,
+      "computed_value": 116,
+      "math_matches": true,
+      "kolel_note": "plain (non-sofit) value for the final kaf",
+      "explanation": "The month Kislev equals נמוך ('lowly'), the companion teaching to this same page's כ\"ה=דכא -- both tying Chanukah's timing to the theme of humility and self-lowering before Hashem.",
+      "source_author": "Avraham Dov of Avritch",
+      "source_book": "Bat Ayin",
+      "book_slug": "bat-ayin",
+      "page": 445,
+      "link": "https://www.sefaria.org/Bat_Ayin",
+      "added_run": "2027-01-02"
+    },
+    {
+      "category": "gematria",
+      "word": "תבל",
+      "transliteration": "teivel (the world)",
+      "value": 432,
+      "computed_value": 432,
+      "math_matches": true,
+      "kolel_note": null,
+      "explanation": "'Lehiyos moshlim bekerev teivel' (to rule within the world, from the Friday-night piyut Eil Adon) -- תב\"ל equals twice יראה, hinting that the two lights, the Shabbos candle and the Chanukah candle, correspond to two modes of divine service (two aspects of fear/awe) through which all blessing is drawn down into the world.",
+      "source_author": "Avraham Dov of Avritch",
+      "source_book": "Bat Ayin",
+      "book_slug": "bat-ayin",
+      "page": 456,
+      "link": "https://www.sefaria.org/Bat_Ayin",
       "added_run": "2027-01-02"
     }
   ]
