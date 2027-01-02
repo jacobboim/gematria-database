@@ -3,7 +3,7 @@
   "title": "Gematria / Roshei Teivos / Sofei Teivos Database",
   "description": "Built incrementally from the Otzar HaSefarim MCP archive (otzar-hasefarim-mcp connector).",
   "last_updated": "2027-01-02",
-  "entry_count": 1421
+  "entry_count": 1425
  },
  "entries": [
   {
@@ -6793,7 +6793,7 @@
    "computed_value": 317,
    "math_matches": true,
    "kolel_note": null,
-   "explanation": "The hidden aleph written small in the opening word 'ויקרא' (the famous א' זעירא) is alluded to by the word's own gematria, which equals the sum of the spelled-out names of the letters that make up aleph itself (קוף + יוד + אלף).",
+   "explanation": "The hidden aleph written small in the opening word 'ויקרא' (the famous א' זעירא) is alluded to by the word's own gematria, which equals the sum of the spelled-out names of the letters that make up aleph itself (קוף + יוד + אלף). Also found restated verbatim in Otzar Gilyonei Divrei Torah Stitchin - 5786 (tshp-v), p.180.",
    "source_author": "Rav Mottel",
    "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5781",
    "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-a",
@@ -18285,7 +18285,7 @@
    "computed_value": 310,
    "math_matches": true,
    "kolel_note": null,
-   "explanation": "The sefer phrases this as 'אבן יקר בגימ'' עמר' (a precious stone = the Omer), but the exact numeric match is the word 'יקר' itself equaling 'עמר' (310) -- tying the Omer offering's barley to the process of refining the body's 'dust' element into something as precious as the sapphire of the Luchot.",
+   "explanation": "The sefer phrases this as 'אבן יקר בגימ'' עמר' (a precious stone = the Omer), but the exact numeric match is the word 'יקר' itself equaling 'עמר' (310) -- tying the Omer offering's barley to the process of refining the body's 'dust' element into something as precious as the sapphire of the Luchot. A second route to the same value: this same book_slug's Stitchin 5786/p.180 reaches יקר(310) via 'נס'(110, plain) plus the combined milui of סמ\"ך and מ\"ם (120+80=200).",
    "source_author": "Rav Mottel",
    "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5784",
    "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-d",
@@ -22768,6 +22768,70 @@
    "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-v",
    "page": 164,
    "link": "https://drive.google.com/file/d/1AXEEqTIKx6XfY7_INPBwL3FnS5as-k5O/view#page=4",
+   "added_run": "2027-01-02"
+  },
+  {
+   "category": "gematria",
+   "word": "מכם",
+   "transliteration": "michem",
+   "value": null,
+   "computed_value": 100,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "From the verse אדם כי יקריב מכם קרבן (Vayikra 1:2), the word מכם (100) numerically matches the Sitra Achra's own name ס\"מ (100) -- the korbanos come precisely to subdue the hold that name has, hinted in that very word, per Chazal's reading 'im rak hu michem' on a related verse.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5786",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-v",
+   "page": 180,
+   "link": "https://drive.google.com/file/d/1VoXdNUU6B6hq-YXAGNv6Jk5mDzMn_Nh4/view#page=4",
+   "added_run": "2027-01-02"
+  },
+  {
+   "category": "gematria",
+   "word": "פס\"ח (בין מילוי סמ\"ך מ\"ם למילוי ב\"ן)",
+   "transliteration": "pesach (the gap between two milui sums)",
+   "value": null,
+   "computed_value": 148,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "The combined milui of סמ\"ך and מ\"ם (120+80=200) minus the milui of shem Havaya's own ב\"ן filling (יו\"ד ה\"ה ו\"ו ה\"ה = 52) leaves 148 = פסח -- on Pesach the Sitra Achra's סמ\"ך מ\"ם filling is subdued and replaced by ב\"ן פס\"ח.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5786",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-v",
+   "page": 180,
+   "link": "https://drive.google.com/file/d/1VoXdNUU6B6hq-YXAGNv6Jk5mDzMn_Nh4/view#page=4",
+   "added_run": "2027-01-02"
+  },
+  {
+   "category": "gematria",
+   "word": "מנין פסוקי פרשת ויקרא",
+   "transliteration": "the 111 pesukim of parshas Vayikra",
+   "value": null,
+   "computed_value": 111,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "Parshas Vayikra's own 111 pesukim equal אל\"ף, the milui of the letter Aleph -- the same value reached by the word עולה (the korban olah), both echoing the small aleph (א' זעירא) in the parsha's opening word ויקרא.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5786",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-v",
+   "page": 180,
+   "link": "https://drive.google.com/file/d/1VoXdNUU6B6hq-YXAGNv6Jk5mDzMn_Nh4/view#page=4",
+   "added_run": "2027-01-02"
+  },
+  {
+   "category": "gematria",
+   "word": "פסוקי פרשת האזינו",
+   "transliteration": "the 52 pesukim of parshas Ha'azinu",
+   "value": null,
+   "computed_value": 52,
+   "math_matches": true,
+   "kolel_note": null,
+   "explanation": "Parshas Ha'azinu's own 52 pesukim equal ב\"ן, shem Havaya's ב\"ן filling -- tying the parsha (whose verse 'כי לא דבר רק הוא מכם', Devarim 32:47, Chazal read as 'if it is empty, it is from/because of you') to the filled-in state of Kedusha (milui ב\"ן) that supplants the Sitra Achra's own 100-value 'מכם' filling.",
+   "source_author": "Rav Mottel",
+   "source_book": "Otzar Gilyonei Divrei Torah Stitchin - 5786",
+   "book_slug": "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshp-v",
+   "page": 180,
+   "link": "https://drive.google.com/file/d/1VoXdNUU6B6hq-YXAGNv6Jk5mDzMn_Nh4/view#page=4",
    "added_run": "2027-01-02"
   }
  ]
